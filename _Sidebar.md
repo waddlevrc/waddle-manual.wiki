@@ -9,7 +9,7 @@
 ### [2-2.イベント当日の流れ](https://github.com/waddlevrc/waddle-manual/wiki/cast_event)
 ### [2-3.調理・配膳フロー](https://github.com/waddlevrc/waddle-manual/wiki/flow)
 ## 3.コミュニケーションガイド
-### [3-1.お客様対応](https://github.com/waddlevrc/waddle-manual/wiki/Customer_service)
+### [3-1.お客様対応](https://github.com/waddlevrc/waddle-manual/wiki/customer_service)
 ### 3-2.スタッフ内コミュニケーション
 ### 3-3.危機対応
 ## 4.会場ワールド

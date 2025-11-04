@@ -1,6 +1,6 @@
 ## 0.Home
 ## 1.あひる喫茶-Waddle-について
-### 1-1.[ポリシー](https://github.com/waddlevrc/waddle-manual/wiki/policy)
+### [1-1.ポリシー](https://github.com/waddlevrc/waddle-manual/wiki/policy)
 ### 1-2.イベント企画の経緯
 ### 1-3.運営ロールと責任範囲
 ### 1-4.お客様へのお願い・禁止事項

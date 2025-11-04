@@ -20,5 +20,5 @@
 ### 5-2.イベント当日の流れ
 ### 5-3.運営方針
 ## 6.ライブラリ
-### 6-1.VVRChat関連URL
+### [6-1.VVRChat関連URL](https://github.com/waddlevrc/waddle-manual/wiki/url)
 ### 6-2.アナウンス台本

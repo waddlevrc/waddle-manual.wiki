@@ -3,7 +3,7 @@
 ### [1-1.ポリシー](https://github.com/waddlevrc/waddle-manual/wiki/policy)
 ### [1-2.イベント企画の経緯](https://github.com/waddlevrc/waddle-manual/wiki/background)
 ### [1-3.運営ロールと責任範囲](https://github.com/waddlevrc/waddle-manual/wiki/role)
-### 1-4.お客様へのお願い・禁止事項
+### [1-4.お客様へのお願い・禁止事項](https://github.com/waddlevrc/waddle-manual/wiki/rule)
 ## 2.キャスト向け基本ガイド
 ### 2-1.基本スケジュール
 ### 2-2.イベント当日の流れ

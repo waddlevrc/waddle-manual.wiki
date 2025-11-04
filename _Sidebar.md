@@ -6,7 +6,7 @@
 ### [1-4.お客様へのお願い・禁止事項](https://github.com/waddlevrc/waddle-manual/wiki/rule)
 ## 2.キャスト向け基本ガイド
 ### [2-1.基本スケジュール](https://github.com/waddlevrc/waddle-manual/wiki/castschedule)
-### 2-2.イベント当日の流れ
+### [2-2.イベント当日の流れ](https://github.com/waddlevrc/waddle-manual/wiki/castevent)
 ### 2-3.調理・配膳フロー
 ## 3.コミュニケーションガイド
 ### 3-1.お客様対応

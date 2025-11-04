@@ -21,4 +21,4 @@
 ### 5-3.運営方針
 ## 6.ライブラリ
 ### [6-1.VVRChat関連URL](https://github.com/waddlevrc/waddle-manual/wiki/url)
-### 6-2.アナウンス台本
+### [6-2.アナウンス台本](https://github.com/waddlevrc/waddle-manual/wiki/scenario)

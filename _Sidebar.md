@@ -13,7 +13,7 @@
 ### [3-2.スタッフ内コミュニケーション](https://github.com/waddlevrc/waddle-manual/wiki/staff_communication)
 ### [3-3.危機対応](https://github.com/waddlevrc/waddle-manual/wiki/troubleshooting)
 ## 4.会場ワールド
-### 4-1.ワールド仕様書
+### [4-1.ワールド仕様書](https://github.com/waddlevrc/waddle-manual/wiki/world_manual)
 ### 4-2.バグ報告と機能要望のルール
 ## 5.うんえいぐみ用マニュアル
 ### 5-1.基本スケジュール

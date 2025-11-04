@@ -14,7 +14,7 @@
 ### [3-3.危機対応](https://github.com/waddlevrc/waddle-manual/wiki/troubleshooting)
 ## 4.会場ワールド
 ### [4-1.ワールド仕様書](https://github.com/waddlevrc/waddle-manual/wiki/world_manual)
-### 4-2.バグ報告と機能要望のルール
+### [4-2.バグ報告と機能要望のルール](https://github.com/waddlevrc/waddle-manual/wiki/bug_report)
 ## 5.うんえいぐみ用マニュアル
 ### 5-1.基本スケジュール
 ### 5-2.イベント当日の流れ
